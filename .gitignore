@@ -1,0 +1,11 @@
+# Never commit PDFs — they may be personal documents
+*.pdf
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
